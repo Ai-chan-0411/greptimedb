@@ -12,4 +12,6 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+pub mod array;
 pub(crate) mod builder;
+pub(crate) mod builder2;
